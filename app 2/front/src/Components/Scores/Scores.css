@@ -1,0 +1,112 @@
+.scores-container {
+    background-color: rgb(254, 160, 231);
+    box-shadow: 8px 8px 4px 2px black;
+    border-radius: 15px;
+    border: 5px solid black;
+    padding: 20px;
+    width: 90%;
+    max-width: 800px;
+    height: 650px;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: white;
+    position: relative;
+    animation: fadeIn 0.3s ease-in-out;
+    overflow-x: auto;
+}
+
+.scores-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.scores-header h2 {
+    margin: 0;
+    font-size: 28px;
+    color: white;
+    text-shadow: 2px 2px black;
+}
+
+.close-button {
+    background-color: red;
+    border: none;
+    color: white;
+    font-size: 22px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 2px 2px 0px black;
+}
+
+.close-button:hover {
+    background-color: darkred;
+}
+
+.scores-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.scores-table th,
+.scores-table td {
+    padding: 12px;
+    border: 2px solid white;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+
+.scores-table th {
+    background-color: #ff9cf2;
+}
+
+.scores-table tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.search-bar input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #444;
+  font-size: 16px;
+  width: 50%;
+  font-weight: bold;
+  background-color: #e7e7e7;
+  color: #222;
+}
+
+.search-bar button {
+  background-color: #ff6b6b;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 2px 2px 2px black;
+}
+
+.search-bar button:hover {
+  background-color: #c0392b;
+}
